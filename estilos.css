@@ -84,4 +84,8 @@ p {
 /* seletor Descendente - Onde selecionamos todos os elementos que sao descendentes do primeiro */
 section h2 {
     color: azure;
+
+}
+body{
+    background-color: aliceblue;
 }
