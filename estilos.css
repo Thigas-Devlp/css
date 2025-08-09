@@ -1,0 +1,87 @@
+body {
+    background-color: rgba(8, 0, 255, 0.355);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header h1 {
+    /* para deixar em capslock */
+    text-transform: uppercase
+    /*     para deixar em minusculo 
+    text-transform: lowercase
+         para deixar a primeira letra de cada palavra maiscula  
+    text-transform: capitalize */
+}
+
+main {
+    background-color: blueviolet;
+
+}
+
+main section {
+    text-align: center;
+}
+
+main section p {
+    text-align: inherit;
+}
+
+main section h2 {
+    width: 600px;
+    height: 50px;
+    /* paddind serve para controlar o espacamento do conteudo na secão */
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+
+    /* shorthand - atalho, assim ele aplica o mesmo valor para todas as direçoes  */
+    padding: 20px;
+    /* top/bottom ; left/right */
+    padding: 20px 10px;
+
+    /* espessura / tipo de borda / cor da borda  */
+    border: 3px solid black;
+
+    /* margin controla o espaco fora do elemento */
+    margin-top: 50px;
+    margin-left: 20px;
+}
+
+
+/* seletor tag, onde selecionamos um elemento */
+h1 {
+    /* 
+    O RGB é um modelo de cores baseado na combinação das seguintes cores:
+  
+    R: Red(vermelho)
+    G: Green(verde)
+    B: Blue(azul)
+  
+    Usamos esse modelo, pos ele é usado para representar cores em telas. Exemplo: Monitores, TVs, Celulares e navegadores*/
+    color: red;
+
+    text-align: center;
+}
+
+section {
+    background-color: rgb(86, 99, 110);
+}
+
+p {
+    color: chocolate;
+}
+
+
+/* usamos #(hashtag) para identificar o id - identifier(identificador) */
+#paragrafo-footer {
+    text-align: center;
+}
+
+/* usamos ponto final para identificar uma classe */
+.paragrafo-section {
+    color: blue;
+}
+
+/* seletor Descendente - Onde selecionamos todos os elementos que sao descendentes do primeiro */
+section h2 {
+    color: azure;
+}
